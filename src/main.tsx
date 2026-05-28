@@ -4,13 +4,14 @@ import { createBrowserRouter, RouterProvider } from "react-router";
 import { ThemeProvider } from "../components/ui/theme-provider.tsx";
 import App from "./App.tsx";
 import "./index.css";
-import Layout from "./layout.tsx";
+
+import LayoutNav from "./layoutnav.tsx";
 import Workspace from "./pages/Workspace.tsx";
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <Layout />,
+    element: <LayoutNav />,
     children: [
       {
         index: true,
